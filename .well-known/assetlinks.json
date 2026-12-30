@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mscodemuc.mysteryrestaurant",
+      "sha256_cert_fingerprints": [
+        "EC:C5:42:B5:FF:F5:46:CC:5D:BE:02:C4:86:E6:D6:D0:85:63:2E:1D:89:C4:9B:37:C7:5E:1F:66:F4:FC:88:31",
+        "88:EA:78:1C:E3:A8:65:FB:F2:97:BD:61:79:9C:5B:38:04:BD:04:21:3E:31:4F:60:E6:F6:4D:5C:CB:41:CA:34",
+        "DD:B3:43:9E:00:F5:1A:19:79:53:5E:E7:1A:33:BB:35:F3:51:2C:7B:BE:9C:BF:14:7F:2C:08:DD:81:5A:41:62"
+      ]
+    }
+  }
+]
