@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mscodemuc.mysteryrestaurant",
+      "sha256_cert_fingerprints": [
+        "DD:B3:43:9E:00:F5:1A:19:79:53:5E:E7:1A:33:BB:35:F3:51:2C:7B:BE:9C:BF:14:7F:2C:08:DD:81:5A:41:62"
+      ]
+    }
+  }
+]
